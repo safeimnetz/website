@@ -16,7 +16,7 @@ export default function Home() {
                     <div className={"row"} style={{ width: "100%" }}>
                         <div className={styles.badges}>
                             <div style={{ display: "flex", alignItems: "center" }}>
-                                <Link href="https://play.google.com/store/apps/details?id=at.safeimnetz.app" target='_blank'>
+                                <Link href="https://play.google.com/store/apps/details?id=at.safeimnetz.app.v2" target='_blank'>
                                     <Image src={"/google-play-badge.png"} alt={"Google Play Badge"} width={200} height={58} className="img-fluid" style={{ marginRight: "5px" }} />
                                 </Link>
                             </div>
